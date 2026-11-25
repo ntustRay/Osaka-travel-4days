@@ -4,37 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>2025 大阪世博與環球影城之旅</title>
-    <script>
-        (() => {
-            const base = '/Osaka-travel-4days/';
-            const publicPaths = [base, base + 'index.html'];
-            if (location.origin !== 'https://ntustray.github.io' || !publicPaths.includes(location.pathname)) return;
-            if (location.search || location.hash || navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
-
-            const referrer = document.referrer ? new URL(document.referrer) : null;
-            if (referrer && (referrer.search || referrer.hash || referrer.pathname !== '/')) return;
-
-            const id = 'G-HD7VX91CHX';
-            if (window['ga-disable-' + id]) return;
-            window.dataLayer = window.dataLayer || [];
-            function gtag() { window.dataLayer.push(arguments); }
-            gtag('js', new Date());
-            gtag('config', id, {
-                page_location: location.origin + base,
-                page_referrer: referrer?.origin ?? '',
-                page_title: '大阪 2025',
-                cookie_path: base,
-                cookie_prefix: 'osaka_2025',
-                allow_google_signals: false,
-                allow_ad_personalization_signals: false,
-            });
-            const tag = document.createElement('script');
-            tag.async = true;
-            tag.referrerPolicy = 'no-referrer';
-            tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
-            document.head.append(tag);
-        })();
-    </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
