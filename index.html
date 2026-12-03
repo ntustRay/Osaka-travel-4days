@@ -18,6 +18,7 @@
         - Departure Logistics -> Goal: Change/Inform -> Method: A horizontal bar chart (Chart.js Canvas) visualizing the timeline from checkout to flight departure. -> Interaction: Hovering over bars shows precise timings. -> Justification: This visually emphasizes the tight schedule and the importance of the recommended bus, making the abstract advice concrete and impactful.
         - CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
     <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <link rel="stylesheet" href="vendor/micro-cues/ui.css">
     <style>
         body {
             font-family: 'Noto Sans TC', sans-serif;
@@ -308,9 +309,9 @@
                     <div>
                         <div class="border-b border-gray-200">
                             <nav class="-mb-px flex space-x-4" aria-label="Tabs">
-                                <button class="tab active whitespace-nowrap py-3 px-4 border-b-2 font-medium text-sm" data-target="kintetsu">近鐵難波站</button>
-                                <button class="tab whitespace-nowrap py-3 px-4 border-b-2 font-medium text-sm" data-target="nankai">南海難波站</button>
-                                <button class="tab whitespace-nowrap py-3 px-4 border-b-2 font-medium text-sm" data-target="namba-city">Namba City</button>
+                                <button class="mc-button tab active whitespace-nowrap py-3 px-4 border-b-2 font-medium text-sm" data-target="kintetsu">近鐵難波站</button>
+                                <button class="mc-button tab whitespace-nowrap py-3 px-4 border-b-2 font-medium text-sm" data-target="nankai">南海難波站</button>
+                                <button class="mc-button tab whitespace-nowrap py-3 px-4 border-b-2 font-medium text-sm" data-target="namba-city">Namba City</button>
                             </nav>
                         </div>
                         <div class="mt-4">
